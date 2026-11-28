@@ -1,0 +1,89 @@
+{
+  "exams": [
+    "Calculus",
+    "Networks",
+    "Databases",
+    "Security"
+  ],
+  "edges": [
+    [
+      0,
+      1,
+      12
+    ],
+    [
+      0,
+      2,
+      8
+    ],
+    [
+      0,
+      3,
+      5
+    ],
+    [
+      1,
+      2,
+      15
+    ],
+    [
+      1,
+      3,
+      6
+    ],
+    [
+      2,
+      3,
+      10
+    ]
+  ],
+  "total_weight": 56,
+  "brute_force_optimum": 42,
+  "optimal_assignments": [
+    "0101",
+    "1010"
+  ],
+  "qaoa_layers": 2,
+  "shots": 4096,
+  "optimised_expectation": 37.79,
+  "ideal_expected_cut": 37.726,
+  "noisy_expected_cut": 32.651,
+  "mitigated_expected_cut": 33.574,
+  "best_sampled_assignment": "1010",
+  "best_sampled_cut": 42,
+  "best_slots": {
+    "0": [
+      "Networks",
+      "Security"
+    ],
+    "1": [
+      "Calculus",
+      "Databases"
+    ]
+  },
+  "approximation_ratio_ideal": 0.898,
+  "top_ideal_counts": {
+    "1010": 1005,
+    "0011": 990,
+    "0101": 979,
+    "1100": 948,
+    "1001": 35,
+    "0110": 30
+  },
+  "top_noisy_counts": {
+    "0011": 610,
+    "1010": 609,
+    "0101": 595,
+    "1100": 569,
+    "1000": 195,
+    "0001": 183
+  },
+  "top_mitigated_counts": {
+    "0011": 698,
+    "0101": 687,
+    "1010": 685,
+    "1100": 648,
+    "1011": 151,
+    "1110": 147
+  }
+}
